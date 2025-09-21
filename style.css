@@ -1,0 +1,307 @@
+/* Add your CSS here */
+
+/* White background for the whole page */
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial, sans-serif;
+	background: #fff;
+	min-height: 100vh;
+	/* Center everything horizontally */
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+/* Header with blue gradient background */
+header {
+  width: 100vw;         /* Always fill the full width of the screen */
+  margin-left: auto;       /* No margin on the left */
+  margin-right: auto;      /* No margin on the right */
+	max-width: none;      /* Remove any maximum width */
+	text-align: center;
+	padding-top: 12px;    /* Space above the logo and heading */
+	padding-bottom: 12px; /* Space below the heading */
+	color: white;
+	background: linear-gradient(135deg, #1976d2 0%, #2196f3 100%);
+}
+
+/* Style the Intel logo at the top */
+.top-logo {
+	width: 30px;    /* You can change this value to make it bigger or smaller */
+	height: 80px;    /* Keeps the image from stretching */
+	display: flex;  /* Makes centering work */
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 32px;
+}
+
+/* Main heading style */
+h1 {
+	font-size: 2.8em;
+	font-weight: bold;
+	margin: 0 0 18px 0;
+	letter-spacing: 2px;
+	color: white;
+}
+
+/* Subheading description style */
+.subheading {
+	font-size: 1.25em;
+	color: #e3f2fd;
+	margin-bottom: 10px;
+	margin-top: 0;
+	max-width: 700px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* Timeline window styles */
+.window {
+	width: 80vw;           /* Use 80% of the viewport width */
+	max-width: 700px;      /* Maximum width is now 700px */
+	margin: 30px auto;     /* Center the window with less vertical space */
+	background: white;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+	overflow-x: auto;      /* Enable horizontal scroll */
+	white-space: nowrap;   /* Prevent cards from wrapping */
+	padding: 24px 0;       /* Less padding for a smaller window */
+
+	/* Enable scroll snap for horizontal scrolling */
+	scroll-snap-type: x mandatory;
+}
+
+/* Card styles */
+.card {
+	display: inline-block;
+	vertical-align: top;
+	width: 270px;
+	margin: 0 18px;
+	background: white;
+	border-radius: 6px;
+	box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+	padding: 18px 18px 16px 18px;
+	text-align: left;
+	transition: box-shadow 0.2s, transform 0.2s;
+	position: relative;
+}
+.card:hover {
+	box-shadow: 0 8px 24px rgba(25, 118, 210, 0.18);
+	transform: translateY(-4px) scale(1.03);
+	z-index: 2;
+}
+
+/* Card image styles */
+.card img {
+	width: 100%;
+	height: 110px;
+	object-fit: cover;
+	border-radius: 4px;
+	margin-bottom: 12px;
+}
+
+/* Card heading styles */
+.card h2 {
+	font-size: 1.3em;
+	color: #1976d2;
+	margin-bottom: 6px;
+}
+.card h3 {
+	font-size: 1.1em;
+	color: #222;
+	margin-bottom: 10px;
+}
+
+/* Card paragraph styles */
+.card p {
+	color: #333;
+	font-size: 1em;
+	margin-bottom: 0;
+}
+
+/* Remove global text centering and div margin */
+/* Create a horizontal scrollable window */
+.window {
+	width: 90vw;
+	max-width: 1000px;
+	margin: 40px auto;
+	background: white;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+	overflow-x: auto; /* Enable horizontal scroll */
+	white-space: nowrap; /* Prevent cards from wrapping */
+	padding: 30px 0;
+
+	/* Enable scroll snap for horizontal scrolling */
+	scroll-snap-type: x mandatory;
+}
+
+/* Make each card snap to the start of the window when scrolling */
+.card {
+	display: inline-block;
+	vertical-align: top;
+	width: 300px;
+	margin: 0 20px;
+	background: #f8f8f8;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	padding: 20px;
+	text-align: center;
+
+	/* Snap each card to the start of the scroll container */
+	scroll-snap-align: start;
+}
+
+/* Center all text on the page */
+body {
+	text-align: center;
+}
+
+/* Center header text and logo */
+header {
+	text-align: center;
+}
+/* Make the top logo larger */
+.top-logo {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	width: 100%; /* Larger logo */
+	max-width: 100%;
+	margin-bottom: 10px;
+}
+
+/* Center section text */
+section {
+	text-align: center;
+}
+
+/* Center all images in the gallery or cards */
+img {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+/* Optional: Add spacing between cards */
+div {
+	margin-bottom: 30px;
+}
+
+/* Optional: Style headings for clarity */
+h1 {
+	margin-top: 0;
+	margin-bottom: 10px;
+}
+h2, h3 {
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+/* Style the subheading description */
+.subheading {
+	font-size: 1.2em;
+	color: #333;
+	margin-bottom: 20px;
+}
+
+/* Overlay card styles for showing info on click */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(25, 118, 210, 0.85); /* Semi-transparent blue */
+  color: #fff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 18px;
+  box-sizing: border-box;
+  z-index: 10;
+  font-size: 1.1em;
+  overflow: auto;
+  word-break: break-word;
+  /* Make sure text wraps to the next line if it's too long */
+  white-space: normal;
+}
+
+/* Hide overlay by default */
+.overlay.hidden {
+  display: none;
+}
+
+/* Make overlay text shrink if it overflows */
+.overlay p {
+  margin: 0;
+  width: 100%;
+  /* Use a smaller font size for long text */
+  font-size: 1em;
+}
+
+/* Use media queries to shrink font size for smaller cards or lots of text */
+@media (max-width: 350px) {
+  .overlay {
+    font-size: 0.9em;
+  }
+}
+@media (max-width: 300px) {
+  .overlay {
+    font-size: 0.8em;
+  }
+}
+
+/* Make the main content scale nicely on big screens */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  min-height: 100vh;
+  /* Center everything horizontally */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Limit the width of the header and timeline window for large screens */
+header,
+.window {
+  width: 100%;
+  max-width: 1200px; /* Don't let content get too wide */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Make cards a bit bigger on large screens */
+@media (min-width: 1400px) {
+  .card {
+    width: 320px;
+    font-size: 1.1em;
+  }
+  .window {
+    max-width: 1400px;
+  }
+}
+
+/* Make main heading smaller and reduce letter spacing on small screens */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.6em;      /* Smaller heading font */
+    letter-spacing: 1px;   /* Less space between letters */
+    margin-bottom: 8px;    /* Less space below heading */
+  }
+  .subheading {
+    font-size: 1em;        /* Smaller subheading font */
+    margin-bottom: 8px;
+  }
+  .card {
+    width: 220px;          /* Smaller cards */
+    margin: 0 10px;       /* Less space between cards */
+    padding: 15px;        /* Less padding inside cards */
+  }
+}

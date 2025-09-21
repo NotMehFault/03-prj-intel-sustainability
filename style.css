@@ -206,7 +206,7 @@ h2, h3 {
 	margin-bottom: 20px;
 }
 
-/* Overlay card styles for showing info on click */
+/* Overlay card styles for showing info on hover */
 .overlay {
   position: absolute;
   top: 0;
@@ -228,11 +228,13 @@ h2, h3 {
   word-break: break-word;
   /* Make sure text wraps to the next line if it's too long */
   white-space: normal;
+  /* Hide overlay by default */
+  display: none;
 }
 
-/* Hide overlay by default */
-.overlay.hidden {
-  display: none;
+/* Show overlay when hovering over the card */
+.card:hover .overlay {
+  display: flex;
 }
 
 /* Make overlay text shrink if it overflows */
@@ -303,5 +305,27 @@ header,
     width: 220px;          /* Smaller cards */
     margin: 0 10px;       /* Less space between cards */
     padding: 15px;        /* Less padding inside cards */
+  }
+}
+
+/* For small screens, stack cards vertically and allow vertical scrolling */
+@media (max-width: 600px) {
+  /* Make the timeline window scroll vertically instead of horizontally */
+  .window {
+    display: block;              /* Stack cards vertically */
+    overflow-x: visible;         /* No horizontal scroll */
+    overflow-y: auto;            /* Enable vertical scroll if needed */
+    white-space: normal;         /* Allow cards to wrap to next line */
+    padding: 10px 0;             /* Less padding for small screens */
+    max-width: 100%;             /* Use full width */
+    width: 100%;
+    scroll-snap-type: none;      /* Disable horizontal snap */
+  }
+  /* Make each card take full width and stack */
+  .card {
+    display: block;              /* Stack cards vertically */
+    width: 90vw;                 /* Use most of the screen width */
+    margin: 10px auto;           /* Space between cards, center them */
+    scroll-snap-align: none;     /* Disable snap */
   }
 }

@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Add Bootstrap CSS for easy styling -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel: Sustainability Through the Ages</title>
@@ -151,6 +154,79 @@
     </div>
   <p>Scroll to view timeline | Hover over cards to learn more!</p>
 
+  <!-- New Bootstrap grid section: Responsive three-column layout -->
+  <section class="container mt-5">
+    <!-- Use Bootstrap's row to create a horizontal group of columns -->
+    <div class="row">
+      <!-- First column: col-12 for mobile, col-md-4 for medium and up -->
+      <div class="col-12 col-md-4 mb-4">
+        <!-- Add your content for column 1 here -->
+        <div class="p-3 border bg-light rounded">
+          <h2>Column 1</h2>
+          <p>This is the first column. On small screens, it appears on top.</p>
+        </div>
+      </div>
+      <!-- Second column -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="p-3 border bg-light rounded">
+          <h2>Column 2</h2>
+          <p>This is the second column. On larger screens, columns are side by side.</p>
+        </div>
+      </div>
+      <!-- Third column -->
+      <div class="col-12 col-md-4 mb-4">
+        <div class="p-3 border bg-light rounded">
+          <h2>Column 3</h2>
+          <p>This is the third column. The layout is responsive and beginner-friendly.</p>
+        </div>
+      </div>
+    </div>
+    <!-- End of Bootstrap grid row -->
+  </section>
+
+  <!-- Newsletter subscription section using Bootstrap -->
+  <section class="container mt-5 mb-5">
+    <!-- Section heading -->
+    <h2 class="mb-3">Subscribe to Intel's Newsletter</h2>
+    <!-- Bootstrap form for email subscription -->
+    <form>
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-6">
+          <!-- Email input field -->
+          <input 
+            type="email" 
+            class="form-control mb-2" 
+            placeholder="Enter your email address" 
+            required
+          >
+        </div>
+        <div class="col-12 col-md-2">
+          <!-- Subscribe button -->
+          <button type="submit" class="btn btn-primary w-100">
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </form>
+    <!-- Add a note for beginners -->
+    <p class="mt-2 text-muted" style="font-size: 0.95em;">
+      We'll send you updates about Intel's latest sustainability news.
+    </p>
+  </section>
+
+  <!-- Simple Bootstrap footer for beginners -->
+  <footer class="bg-light mt-5 pt-4 pb-3 w-100">
+    <!-- Use container-fluid to make footer content stretch full width -->
+    <div class="container-fluid text-center mb-2">
+      <small>&copy; 2024 Intel Corporation. All rights reserved.</small>
+    </div>
+    <div class="container-fluid text-center">
+      <a href="#" class="mx-2 text-decoration-none text-secondary">Privacy Policy</a>
+      <a href="#" class="mx-2 text-decoration-none text-secondary">Terms of Use</a>
+      <a href="#" class="mx-2 text-decoration-none text-secondary">Contact</a>
+    </div>
+  </footer>
+
   <!-- Add this script before </body> for beginner-friendly JS -->
   <script>
     // Show overlay when card is clicked
@@ -169,5 +245,7 @@
       };
     }
   </script>
+</body>
+</html>
 </body>
 </html>

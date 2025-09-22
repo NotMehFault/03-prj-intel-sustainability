@@ -13,6 +13,25 @@ body {
 	align-items: center;
 }
 
+/* Make the page content fill the screen and push the footer to the bottom */
+.page-content {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Footer stays at the bottom and uses Intel blue background */
+footer {
+  flex-shrink: 0;
+  background: #1976d2;   /* Intel blue background */
+  color: #000000;        /* Black text for readability */
+  width: 100%;           /* Stretch footer across the screen */
+  /* Remove position: fixed so it does not follow scrolling */
+  /* padding for content */
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
 /* Header with blue gradient background */
 header {
   width: 100vw;         /* Always fill the full width of the screen */
@@ -23,7 +42,7 @@ header {
 	padding-top: 12px;    /* Space above the logo and heading */
 	padding-bottom: 12px; /* Space below the heading */
 	color: white;
-	background: linear-gradient(135deg, #1976d2 0%, #2196f3 100%);
+	
 }
 
 /* Style the Intel logo at the top */
@@ -329,3 +348,19 @@ header,
     scroll-snap-align: none;     /* Disable snap */
   }
 }
+
+/* Background color for all main content below the timeline */
+.main-content-bg {
+  background: linear-gradient(135deg, #1976d2 0%, #2196f3 100%);
+  width: 100%;
+  margin-bottom: 80px; /* Space for footer height */
+}
+
+/* Background color for everything above the timeline section (Intel blue) */
+.header-bg {
+  background: linear-gradient(135deg, #1976d2 0%, #2196f3 100%);
+  width: 100%;
+
+}
+
+

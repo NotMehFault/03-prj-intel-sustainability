@@ -10,223 +10,249 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Everything above the timeline section gets a different background color -->
+  <div class="header-bg">
+    <!-- Header / Hero Section -->
+    <header>
+      <div>
+        <!-- Intel logo at the top (larger) -->
+        <img src="img/intel-header-logo.svg" alt="Intel Logo" class="top-logo" />
 
-  <!-- Header / Hero Section -->
-  <header>
-    <div>
-      <!-- Intel logo at the top (larger) -->
-      <img src="img/intel-header-logo.svg" alt="Intel Logo" class="top-logo" />
+        <!-- Main Heading below logo -->
+        <h1>
+          Sustainability Through the Ages
+        </h1>
 
-      <!-- Main Heading below logo -->
-      <h1>
-        Sustainability Through the Ages
-      </h1>
-
-      <!-- Subheading / Description below main heading -->
-      <p class="subheading">
-        Explore Intel's journey through time, discovering how our commitment
-        to innovation has shaped a more sustainable future for technology 
-        and our planet.
-      </p>
-    </div>
-  </header>
+        <!-- Subheading / Description below main heading -->
+        <p class="subheading">
+          Explore Intel's journey through time, discovering how our commitment
+          to innovation has shaped a more sustainable future for technology
+          and our planet.
+        </p>
+      </div>
+    </header>
+  </div>
 
   <!-- Timeline Cards Section -->
-    <!-- Timeline Cards Section -->
-    <div class="window">
-      <!-- Card 1: 1968 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/1.jpg" alt="Intel Founded" />
-        <h2>1968</h2>
-        <h3>Intel Founded</h3>
-        
-        <!-- Overlay for Card 1 -->
-        <div class="overlay hidden">
-          Robert Noyce and Gordon Moore rename the newly formed company 
-          NM Electronics to Intel Corporation, laying the foundation for 
-          decades of technological innovation.
-        </div>
-      </div>
+  <div class="window">
+    <!-- Card 1: 1968 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/1.jpg" alt="Intel Founded" />
+      <h2>1968</h2>
+      <h3>Intel Founded</h3>
 
-      <!-- Card 2: 1971 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/2.jpg" alt="First Microprocessor" />
-        <h2>1971</h2>
-        <h3>First Microprocessor</h3>
-        
-        <div class="overlay hidden">
-          Intel debuts the 4004, the world's first commercial microprocessor, 
-          igniting the microprocessor revolution and propelling the future 
-          of computing devices.
-        </div>
-      </div>
-
-      <!-- Card 3: 1978 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/3.jpg" alt="8086 Processor" />
-        <h2>1978</h2>
-        <h3>8086 Processor</h3>
-        
-        <div class="overlay hidden">
-          Launch of the 8086 processor, establishing the x86 architecture 
-          that drives countless PCs and servers in the modern era.
-        </div>
-      </div>
-
-      <!-- Card 4: 1985 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/4.jpg" alt="386 Processor" />
-        <h2>1985</h2>
-        <h3>386 Processor</h3>
-        
-        <div class="overlay hidden">
-          Intel introduces the 386 processor with 32-bit architecture, 
-          ushering in a new era of performance and multitasking for 
-          personal computers.
-        </div>
-      </div>
-
-      <!-- Card 5: 2006 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/1.jpg" alt="Peak GHG Emissions" />
-        <h2>2006</h2>
-        <h3>Peak GHG Emissions</h3>
-        
-        <div class="overlay hidden">
-          This year marks Intel's highest annual greenhouse gas emissions 
-          for operations. Over subsequent years, Intel invests heavily in 
-          chemical abatement, renewable energy, and energy-efficient 
-          manufacturing to reverse this trend.
-        </div>
-      </div>
-
-      <!-- Card 6: 2020 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/2.jpg" alt="RISE Strategy" />
-        <h2>2020</h2>
-        <h3>RISE Strategy</h3>
-        
-        <div class="overlay hidden">
-          Intel launches its RISE (Responsible, Inclusive, Sustainable, 
-          Enabling) strategy and 2030 goals, aiming to drive industry-wide 
-          progress on climate action, water stewardship, and waste reduction.
-        </div>
-      </div>
-
-      <!-- Card 7: 2022 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/3.jpg" alt="Net-Zero By 2040" />
-        <h2>2022</h2>
-        <h3>Net-Zero By 2040</h3>
-        
-        <div class="overlay hidden">
-          Intel announces its commitment to achieve net-zero greenhouse 
-          gas emissions (Scope 1 and 2) across its global operations 
-          by 2040, building on years of environmental initiatives.
-        </div>
-      </div>
-
-      <!-- Card 8: 2023 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/4.jpg" alt="Renewable Electricity" />
-        <h2>2023</h2>
-        <h3>Renewable Electricity</h3>
-        
-        <div class="overlay hidden">
-          The company achieves 99% renewable electricity usage worldwide, 
-          helping to drastically lower carbon emissions and driving progress 
-          toward Intel's long-term sustainability goals.
-        </div>
-      </div>
-
-      <!-- Card 9: 2024 -->
-      <div class="card" onclick="showOverlay(this)">
-        <img src="img/1.jpg" alt="Sustainability Summit" />
-        <h2>2024</h2>
-        <h3>Sustainability Summit</h3>
-        
-        <div class="overlay hidden">
-          Intel hosts its first Sustainability Summit, uniting suppliers, 
-          government officials, and industry leaders to collaborate on 
-          next-generation sustainable semiconductor manufacturing.
-        </div>
+      <!-- Overlay for Card 1 -->
+      <div class="overlay hidden">
+        Robert Noyce and Gordon Moore rename the newly formed company
+        NM Electronics to Intel Corporation, laying the foundation for
+        decades of technological innovation.
       </div>
     </div>
+
+    <!-- Card 2: 1971 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/2.jpg" alt="First Microprocessor" />
+      <h2>1971</h2>
+      <h3>First Microprocessor</h3>
+
+      <div class="overlay hidden">
+        Intel debuts the 4004, the world's first commercial microprocessor,
+        igniting the microprocessor revolution and propelling the future
+        of computing devices.
+      </div>
+    </div>
+
+    <!-- Card 3: 1978 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/3.jpg" alt="8086 Processor" />
+      <h2>1978</h2>
+      <h3>8086 Processor</h3>
+
+      <div class="overlay hidden">
+        Launch of the 8086 processor, establishing the x86 architecture
+        that drives countless PCs and servers in the modern era.
+      </div>
+    </div>
+
+    <!-- Card 4: 1985 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/4.jpg" alt="386 Processor" />
+      <h2>1985</h2>
+      <h3>386 Processor</h3>
+
+      <div class="overlay hidden">
+        Intel introduces the 386 processor with 32-bit architecture,
+        ushering in a new era of performance and multitasking for
+        personal computers.
+      </div>
+    </div>
+
+    <!-- Card 5: 2006 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/1.jpg" alt="Peak GHG Emissions" />
+      <h2>2006</h2>
+      <h3>Peak GHG Emissions</h3>
+
+      <div class="overlay hidden">
+        This year marks Intel's highest annual greenhouse gas emissions
+        for operations. Over subsequent years, Intel invests heavily in
+        chemical abatement, renewable energy, and energy-efficient
+        manufacturing to reverse this trend.
+      </div>
+    </div>
+
+    <!-- Card 6: 2020 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/2.jpg" alt="RISE Strategy" />
+      <h2>2020</h2>
+      <h3>RISE Strategy</h3>
+
+      <div class="overlay hidden">
+        Intel launches its RISE (Responsible, Inclusive, Sustainable,
+        Enabling) strategy and 2030 goals, aiming to drive industry-wide
+        progress on climate action, water stewardship, and waste reduction.
+      </div>
+    </div>
+
+    <!-- Card 7: 2022 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/3.jpg" alt="Net-Zero By 2040" />
+      <h2>2022</h2>
+      <h3>Net-Zero By 2040</h3>
+
+      <div class="overlay hidden">
+        Intel announces its commitment to achieve net-zero greenhouse
+        gas emissions (Scope 1 and 2) across its global operations
+        by 2040, building on years of environmental initiatives.
+      </div>
+    </div>
+
+    <!-- Card 8: 2023 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/4.jpg" alt="Renewable Electricity" />
+      <h2>2023</h2>
+      <h3>Renewable Electricity</h3>
+
+      <div class="overlay hidden">
+        The company achieves 99% renewable electricity usage worldwide,
+        helping to drastically lower carbon emissions and driving progress
+        toward Intel's long-term sustainability goals.
+      </div>
+    </div>
+
+    <!-- Card 9: 2024 -->
+    <div class="card" onclick="showOverlay(this)">
+      <img src="img/1.jpg" alt="Sustainability Summit" />
+      <h2>2024</h2>
+      <h3>Sustainability Summit</h3>
+
+      <div class="overlay hidden">
+        Intel hosts its first Sustainability Summit, uniting suppliers,
+        government officials, and industry leaders to collaborate on
+        next-generation sustainable semiconductor manufacturing.
+      </div>
+    </div>
+  </div>
   <p>Scroll to view timeline | Hover over cards to learn more!</p>
 
-  <!-- New Bootstrap grid section: Responsive three-column layout -->
-  <section class="container mt-5">
-    <!-- Use Bootstrap's row to create a horizontal group of columns -->
-    <div class="row">
-      <!-- First column: col-12 for mobile, col-md-4 for medium and up -->
-      <div class="col-12 col-md-4 mb-4">
-        <!-- Add your content for column 1 here -->
-        <div class="p-3 border bg-light rounded">
-          <h2>Column 1</h2>
-          <p>This is the first column. On small screens, it appears on top.</p>
+  <!-- Main content below the timeline with a different background color -->
+  <div class="main-content-bg min-vh-100">
+    <!-- New Bootstrap grid section: Responsive three-column layout -->
+    <section class="container mt-5">
+      <h2 class="mb-4">Intel's Sustainability Initiatives</h2>
+      <!-- Use Bootstrap's row and gap for spacing -->
+      <div class="row g-4">
+        <!-- First column: make all columns flex and full height -->
+        <div class="col-12 col-md-4 d-flex flex-column">
+          <!-- Card fills the column and matches height with others -->
+          <div class="p-3 border bg-light rounded h-100 d-flex flex-column">
+            <h2>RISE Strategy</h2>
+            <p>
+              Under its RISE (Responsible, Inclusive, Sustainable, Enabling) strategy,
+              Intel sets ambitious 2030 goals, including driving industry-wide
+              progress on climate action, water stewardship, and waste reduction.
+            </p>
+            <!-- Spacer pushes button to bottom if needed -->
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary mt-2">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Second column -->
+        <div class="col-12 col-md-4 d-flex flex-column">
+          <div class="p-3 border bg-light rounded h-100 d-flex flex-column">
+            <h2>Commitment</h2>
+            <p>
+              In 2022, Intel pledged to achieve net-zero greenhouse gas emissions
+              (Scope 1 and 2) by 2040. This commitment builds on decades of
+              environmental initiatives and partnerships across the semiconductor
+              industry.
+            </p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary mt-2">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <!-- Third column -->
+        <div class="col-12 col-md-4 d-flex flex-column">
+          <div class="p-3 border bg-light rounded h-100 d-flex flex-column">
+            <h2>Water &amp; Waste</h2>
+            <p>
+              Intel conserves billions of gallons of water annually and
+              collaborates with local communities to restore watersheds.
+              Intel also upcycles and recycles materials to reduce waste and
+              advance a circular economy.
+            </p>
+            <div class="mt-auto">
+              <a href="#" class="btn btn-primary mt-2">Learn More</a>
+            </div>
+          </div>
         </div>
       </div>
-      <!-- Second column -->
-      <div class="col-12 col-md-4 mb-4">
-        <div class="p-3 border bg-light rounded">
-          <h2>Column 2</h2>
-          <p>This is the second column. On larger screens, columns are side by side.</p>
-        </div>
-      </div>
-      <!-- Third column -->
-      <div class="col-12 col-md-4 mb-4">
-        <div class="p-3 border bg-light rounded">
-          <h2>Column 3</h2>
-          <p>This is the third column. The layout is responsive and beginner-friendly.</p>
-        </div>
-      </div>
-    </div>
-    <!-- End of Bootstrap grid row -->
-  </section>
+      <!-- End of Bootstrap grid row -->
+    </section>
 
-  <!-- Newsletter subscription section using Bootstrap -->
-  <section class="container mt-5 mb-5">
-    <!-- Section heading -->
-    <h2 class="mb-3">Subscribe to Intel's Newsletter</h2>
-    <!-- Bootstrap form for email subscription -->
-    <form>
-      <div class="row justify-content-center">
-        <div class="col-12 col-md-6">
-          <!-- Email input field -->
-          <input 
-            type="email" 
-            class="form-control mb-2" 
-            placeholder="Enter your email address" 
-            required
-          >
+    <!-- Newsletter subscription section using Bootstrap -->
+    <section class="container mt-5 mb-5">
+      <!-- Section heading -->
+      <h2 class="mb-3">Subscribe to Intel's Newsletter</h2>
+      <!-- Bootstrap form for email subscription -->
+      <form>
+        <div class="row justify-content-center">
+          <div class="col-12 col-md-6">
+            <!-- Email input field -->
+            <input
+              type="email"
+              class="form-control mb-2"
+              placeholder="Enter your email address"
+              required
+            >
+            <!-- Subscribe button directly below email input -->
+            <button type="submit" class="btn btn-primary w-100">
+              Subscribe
+            </button>
+          </div>
         </div>
-        <div class="col-12 col-md-2">
-          <!-- Subscribe button -->
-          <button type="submit" class="btn btn-primary w-100">
-            Subscribe
-          </button>
-        </div>
+      </form>
+      <!-- Add a note for beginners -->
+      <p class="mt-2 text-muted" style="font-size: 0.95em;">
+        We'll send you updates about Intel's latest sustainability news.
+      </p>
+    </section>
+
+    <!-- Simple Bootstrap footer for beginners -->
+    <footer class="bg-light mt-5 pt-4 pb-3 w-100">
+      <!-- Use container-fluid to make footer content stretch full width -->
+      <div class="container-fluid text-center mb-2">
+        <small>&copy; 2024 Intel Corporation. All rights reserved.</small>
       </div>
-    </form>
-    <!-- Add a note for beginners -->
-    <p class="mt-2 text-muted" style="font-size: 0.95em;">
-      We'll send you updates about Intel's latest sustainability news.
-    </p>
-  </section>
-
-  <!-- Simple Bootstrap footer for beginners -->
-  <footer class="bg-light mt-5 pt-4 pb-3 w-100">
-    <!-- Use container-fluid to make footer content stretch full width -->
-    <div class="container-fluid text-center mb-2">
-      <small>&copy; 2024 Intel Corporation. All rights reserved.</small>
-    </div>
-    <div class="container-fluid text-center">
-      <a href="#" class="mx-2 text-decoration-none text-secondary">Privacy Policy</a>
-      <a href="#" class="mx-2 text-decoration-none text-secondary">Terms of Use</a>
-      <a href="#" class="mx-2 text-decoration-none text-secondary">Contact</a>
-    </div>
-  </footer>
-
+      <div class="container-fluid text-center">
+        <a href="#" class="mx-2 text-decoration-none text-secondary">Privacy Policy</a>
+        <a href="#" class="mx-2 text-decoration-none text-secondary">Terms of Use</a>
+        <a href="#" class="mx-2 text-decoration-none text-secondary">Contact</a>
+      </div>
+    </footer>
+  </div>
   <!-- Add this script before </body> for beginner-friendly JS -->
   <script>
     // Show overlay when card is clicked
@@ -244,8 +270,32 @@
         overlay.classList.add('hidden');
       };
     }
+
+    // Automatically set RTL direction if the language changes (e.g., Google Translate)
+    (function() {
+      var rtlLangs = ['ar', 'he', 'fa', 'ur'];
+      var lastLang = document.documentElement.lang;
+
+      function updateDirection() {
+        var lang = document.documentElement.lang;
+        if (lang !== lastLang) {
+          lastLang = lang;
+          if (rtlLangs.includes(lang)) {
+            document.documentElement.setAttribute('dir', 'rtl');
+            document.body.setAttribute('dir', 'rtl');
+          } else {
+            document.documentElement.setAttribute('dir', 'ltr');
+            document.body.setAttribute('dir', 'ltr');
+          }
+        }
+      }
+
+      // Check every 500ms for language changes
+      setInterval(updateDirection, 500);
+
+      // Initial direction set
+      updateDirection();
+    })();
   </script>
-</body>
-</html>
 </body>
 </html>
